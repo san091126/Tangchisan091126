@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Tangchisan</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ricardo Tang 鄧梓燊｜澳門F5護理升學履歷，生物化學理科，紅十字義工，多媒體技能，申請澳門理工鏡湖護理學院">
+<meta name="keywords" content="澳門護理, F5理科, 紅十字義工, MOS證照, 護理升學, Macau nursing student">
+<meta name="author" content="Ricardo Tang">
+<meta name="robots" content="index,follow">
+<title>Ricardo Tang｜護理升學個人履歷 CV</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- 圖片彈窗燈箱 -->
+<div class="lightbox" id="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img src="" alt="預覽大圖" id="lightboxImg">
+</div>
+
+<!-- 載入動畫遮罩 -->
+<div class="loader-wrap">
+    <div class="loader"></div>
+</div>
+
+<!-- 頁面滾動進度條 -->
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<!-- 左上角切換按鈕：深色/語言 -->
+<div class="top-controls">
+    <button class="theme-toggle" id="themeToggle" aria-label="切換深淺色模式">🌙</button>
+    <button class="lang-toggle" id="langToggle" aria-label="切換中英語言">EN / 中文</button>
+</div>
+
+<!-- 右側中間 Tab 前後切換 -->
+<div class="page-switch-buttons">
+    <button class="page-btn prev-page" id="prevPage" aria-label="上一頁">←</button>
+    <button class="page-btn next-page" id="nextPage" aria-label="下一頁">→</button>
+</div>
+
+<!-- 右側章節快速跳轉導航點 -->
+<nav class="sidebar-nav" aria-label="章節快速導航">
+    <a href="#intro" class="nav-item" data-text="概要"></a>
+    <a href="#project" class="nav-item" data-text="作品證照"></a>
+    <a href="#education" class="nav-item" data-text="經歷"></a>
+    <a href="#ability" class="nav-item" data-text="專業技能"></a>
+    <a href="#plan" class="nav-item" data-text="升學規劃"></a>
+</nav>
+
+<!-- 右下角固定按鈕：返回頂部 + 列印 -->
+<div class="fixed-buttons">
+    <a href="#" class="fixed-btn" id="backTop" aria-label="返回頁面頂部">↑</a>
+    <button class="fixed-btn" id="printBtn" aria-label="列印履歷">🖨</button>
+</div>
+
+<main class="cv-container">
+    <!-- 麵包屑導航 -->
+    <div class="breadcrumb scroll-animate">
+        <a href="#">Home</a> / <span data-i18n="cvTitle">個人履歷</span>
+    </div>
+
+    <!-- 頭像個人資訊區 -->
+    <header class="cv-header scroll-animate">
+        <div class="header-left">
+            <img class="avatar" data-img="https://i.ibb.co/4ZfvNcDp/ee60f2594b85f450203c82892f4d9c38.jpg"
+                 src="https://i.ibb.co/4ZfvNcDp/ee60f2594b85f450203c82892f4d9c38.jpg" alt="個人頭像" loading="lazy">
+            <div class="name-title">
+                <h1>Ricardo Tang 鄧梓燊</h1>
+                <p data-i18n="cvSubtitle">中五理科生｜升學目標：澳門護理專業</p>
+            </div>
+        </div>
+        <div class="contact-top">
+            <p><span data-i18n="phone">手提電話</span>：(+853) 6224 3822</p>
+            <p><span data-i18n="email">電郵</span>：tangchisan3@gmail.com</p>
+        </div>
+    </header>
+
+    <!-- 基礎標籤資訊 -->
+    <div class="base-info scroll-animate">
+        <span>📅 <strong data-i18n="locLabel">居住地</strong>：澳門</span>
+        <span>🏫 <strong data-i18n="schoolLabel">就讀學校</strong>：聖若瑟教區中學第五校 F5 理科班</span>
+        <span>🎯 <strong data-i18n="targetLabel">升學目標</strong>：護理學士課程</span>
+    </div>
+
+    <!-- Tab 分頁切換欄 -->
+    <div class="tab-bar scroll-animate">
+        <button class="tab-btn active" data-tab="tab-1" data-i18n="tab1">履歷概要</button>
+        <button class="tab-btn" data-tab="tab-2" data-i18n="tab2">學術及證照</button>
+        <button class="tab-btn" data-tab="tab-3" data-i18n="tab3">護理相關經歷</button>
+        <button class="tab-btn" data-tab="tab-4" data-i18n="tab4">專業技能</button>
+        <button class="tab-btn" data-tab="tab-5" data-i18n="tab5">升學與職業規劃</button>
+    </div>
+
+    <!-- Tab1 履歷概要 -->
+    <div class="tab-content show" id="tab-1">
+        <section id="intro" class="scroll-animate">
+            <h2 data-i18n="introTitle">個人簡介</h2>
+            <p data-i18n="introText">本人土生土長澳門，現就讀聖若瑟教區中學第五校中五年級理科班，預計2027年完成中學課程。中三起確定以護理作為長遠升學及職業方向，長期在家照顧長輩與弟妹，累積日常觀察、情緒安撫、基礎身體監護經驗，具備護士必備同理心與責任感。主修生物、化學，長期參加紅十字會安老義工與急救訓練，同時掌握多媒體製作，可獨立製作社區衛生教育宣傳素材。</p>
+
+            <h3 data-i18n="strengthTitle">核心競爭優勢（量化總結）</h3>
+            <ul>
+                <li data-i18n="str1">理科基礎紮實，生物、化學成績穩定，匹配護理先修課需求</li>
+                <li data-i18n="str2">紅十字會義工累計服務<span class="data-tag">60+ 小時</span>，安老陪伴、起居協助、社區衛教實戰經驗充足</li>
+                <li data-i18n="str3">三語溝通流利：粵語母語、普通話流暢、英語可應對基礎醫療對話，適合澳門多元病患環境</li>
+                <li data-i18n="str4">長期參與校內多支運動隊，體能充足，適合護理輪班、長時間站立高壓臨床工作</li>
+                <li data-i18n="str5">持有MOS PowerPoint國際證照，獨立開發醫護科普網站、剪輯衛教短片，具備健康教育推廣能力</li>
+                <li data-i18n="str6">完成紅十字基礎急救課程，掌握生命徵象觀察、輕傷包紮、突發不適應急處理能力</li>
+            </ul>
+        </section>
+    </div>
+
+    <!-- Tab2 學術作品 & 證照 -->
+    <div class="tab-content" id="tab-2">
+        <section id="project" class="scroll-animate">
+            <h2 data-i18n="projTitle">醫護相關學術專案｜程式與多媒體作品</h2>
+            <div class="gallery-grid">
+                <a class="gallery-card" href="https://cyrus0606.github.io/F5BIO-CV/" target="_blank" rel="noopener noreferrer">
+                    <span class="cert-tag" data-i18n="tagWeb">生物科普網站</span>
+                    <img data-img="https://i.ibb.co/yFbQVm5G/IMG-7366.jpg" src="https://i.ibb.co/yFbQVm5G/IMG-7366.jpg" alt="人體生理網站截圖" loading="lazy">
+                    <div class="gallery-desc">
+                        <h4 data-i18n="proj1Name">人體生理科普靜態網站</h4>
+                        <p data-i18n="proj1Desc">獨立使用HTML/CSS搭建，整理循環、呼吸、消化系統知識，作為中五生物期末專案，適合青少年衛生教育推廣。</p>
+                        <span class="link-text" data-i18n="viewLink">點擊瀏覽完整網站</span>
+                    </div>
+                </a>
+            </div>
+
+            <h3 data-i18n="vidTitle">科普短片作品</h3>
+            <div class="gallery-grid">
+                <a class="gallery-card" href="https://youtu.be/2xdVC3THp3g" target="_blank" rel="noopener noreferrer">
+                    <span class="cert-tag" data-i18n="tagVideo">人文科普影片</span>
+                    <img data-img="https://i.ibb.co/fYjjWnHy/IMG-7364.jpg" src="https://i.ibb.co/fYjjWnHy/IMG-7364.jpg" alt="澳門歷史短片截圖" loading="lazy">
+                    <div class="gallery-desc">
+                        <h4 data-i18n="vid1Name">澳門歷史文化科普短片</h4>
+                        <p data-i18n="vid1Desc">獨立拍攝、撰稿、Premiere剪輯，練習將專業資訊簡化通俗表達，訓練護理衛教口語表達邏輯。</p>
+                        <span class="link-text" data-i18n="ytLink">前往YouTube觀看</span>
+                    </div>
+                </a>
+                <a class="gallery-card" href="https://youtu.be/9JsVvetUh_I" target="_blank" rel="noopener noreferrer">
+                    <span class="cert-tag" data-i18n="tagChem">化學科普影片</span>
+                    <img data-img="https://i.ibb.co/ZzFRJdyj/IMG-7365.jpg" src="https://i.ibb.co/ZzFRJdyj/IMG-7365.jpg" alt="化學短片截圖" loading="lazy">
+                    <div class="gallery-desc">
+                        <h4 data-i18n="vid2Name">化學基礎原理科普短片</h4>
+                        <p data-i18n="vid2Desc">梳理基礎化學反應、物質特性，鞏固護理必備化學基礎，訓練圖文資訊整合與通俗講解能力。</p>
+                        <span class="link-text" data-i18n="ytLink">前往YouTube觀看</span>
+                    </div>
+                </a>
+            </div>
+
+            <h3 data-i18n="certTitle">證書分類展示</h3>
+            <div class="gallery-grid">
+                <div class="gallery-card">
+                    <span class="cert-tag" data-i18n="tagIT">國際電腦證照</span>
+                    <img data-img="https://i.ibb.co/j9rfP7V3/IMG-7355.jpg" src="https://i.ibb.co/j9rfP7V3/IMG-7355.jpg" alt="MOS PowerPoint證書" loading="lazy">
+                    <div class="gallery-desc">
+                        <h4>MOS PowerPoint 2016</h4>
+                        <p data-i18n="cert1Desc">可獨立製作衛生教育簡報、病患宣教視覺手冊素材。</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <span class="cert-tag" data-i18n="tagExchange">人文交流證書</span>
+                    <img data-img="https://i.ibb.co/bg3bKCp8/IMG-7359.jpg" src="https://i.ibb.co/bg3bKCp8/IMG-7359.jpg" alt="麗江研習證" loading="lazy">
+                    <div class="gallery-desc">
+                        <h4 data-i18n="cert2Name">內地麗江文化研習證明</h4>
+                        <p data-i18n="cert2Desc">提升跨文化溝通、傾聽安撫能力，適應多元背景病患照護。</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <span class="cert-tag" data-i18n="tagCommunity">社區服務證明</span>
+                    <img data-img="https://i.ibb.co/0yvzNbqV/IMG-7358.png" src="https://i.ibb.co/0yvzNbqV/IMG-7358.png" alt="非遺服務證" loading="lazy">
+                    <div class="gallery-desc">
+                        <h4 data-i18n="cert3Name">非物質文化遺產推廣服務證</h4>
+                        <p data-i18n="cert3Desc">累積面向大眾科普講解經驗，適合社區衛生宣教崗位。</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <span class="cert-tag" data-i18n="tagUni">大學體驗證明</span>
+                    <img data-img="https://i.ibb.co/3mKFBpRz/IMG-7356.jpg" src="https://i.ibb.co/3mKFBpRz/IMG-7356.jpg" alt="澳大科學營證" loading="lazy">
+                    <div class="gallery-desc">
+                        <h4 data-i18n="cert4Name">澳門大學體驗課程證明</h4>
+                        <p data-i18n="cert4Desc">提前適應大學自主學習模式，為護理學士課程做好準備。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Tab3 護理經歷（義工/校內/科學營） -->
+    <div class="tab-content" id="tab-3">
+        <section id="education" class="scroll-animate">
+            <h2 data-i18n="eduTitle">學歷背景</h2>
+            <div class="timeline-item">
+                <span class="time-label" data-i18n="currentStudy">就讀中學｜聖若瑟教區中學第五校 F5 理科班</span>
+                <p data-i18n="eduDesc">重點修讀生物、化學兩門護理核心先修科目，持續鞏固人體生理、基礎化學知識；預計2027年7月完成中學畢業，目標申請澳門本地護理相關學士課程。</p>
+            </div>
+
+            <h3 data-i18n="expTitle">個人綜合經歷</h3>
+            <h4 data-i18n="schoolExp">校內領袖與團隊經歷</h4>
+            <div class="timeline-item">
+                <span class="time-label">2021‑2024 <span class="data-tag" data-i18n="fourYr">四年資歷</span>：<span data-i18n="leaderRole">班級領袖生</span></span>
+                <p data-i18n="leaderDesc">長期協助輔導低年級同學、處理團體突發狀況，訓練情緒觀察、衝突安撫、多人協調能力，完全對應病房護理溝通場景需求。</p>
+            </div>
+            <div class="timeline-item">
+                <span class="time-label" data-i18n="sportTeam">校內多支運動隊成員</span>
+                <ul>
+                    <li data-i18n="sportList">籃球隊、排球隊、跳繩隊長期訓練</li>
+                </ul>
+                <p data-i18n="sportDesc">維持穩定體能、耐力與團隊配合意識，適合護理崗長時間站立、輪班、跨團隊協作工作模式。</p>
+            </div>
+
+            <h4 data-i18n="uniCamp">大學體驗與暑期科學營</h4>
+            <div class="timeline-item">
+                <span class="time-label" data-i18n="uniVisit">護理相關院校開放日參觀</span>
+                <ul>
+                    <li data-i18n="u1">澳門理工大學 健康科學學院（護理專場）</li>
+                    <li data-i18n="u2">鏡湖護理學院 課程模擬體驗</li>
+                    <li data-i18n="u3">澳門大學 醫療相關體驗課</li>
+                </ul>
+            </div>
+            <div class="timeline-item">
+                <span class="time-label" data-i18n="campPart">暑期大學科學營參與 <span class="data-tag" data-i18n="twoCamp">兩場大學營隊</span></span>
+                <ul>
+                    <li data-i18n="c1">澳門大學 生命科學科學營</li>
+                    <li data-i18n="c2">澳門科技大學 基礎醫療科學營</li>
+                </ul>
+                <p data-i18n="campDesc">透過實驗課鞏固生物、化學基礎，主動與護理系學長交流升學、臨床實習相關資訊。</p>
+            </div>
+
+            <h3 data-i18n="volTitle">醫護義工服務（核心加分經歷）</h3>
+            <div class="timeline-item">
+                <span class="time-label">澳門紅十字會註冊義工 <span class="data-tag">60+ Hours</span></span>
+                <ul>
+                    <li data-i18n="v1">安老院定期探訪：陪伴獨居長者聊天、協助簡單起居、觀察情緒變化</li>
+                    <li data-i18n="v2">社區衛生宣導活動：向居民講解基礎保健、輕傷護理常識</li>
+                    <li data-i18n="v3">完成紅十字標準基礎急救訓練，掌握生命徵象量測、創傷包紮、突發不適應急流程</li>
+                </ul>
+                <p data-i18n="volDesc">累積真實老年照護場景經驗，熟悉長者常見身體不適、孤獨焦慮情緒，具備護理生必備照護同理心與實務基礎。</p>
+
+                <div class="gallery-grid">
+                    <a class="gallery-card" href="" target="_blank" rel="noopener noreferrer">
+                        <span class="cert-tag" data-i18n="tagVolunteer">安老義工</span>
+                        <img data-img="https://i.ibb.co/PsGygbwF/IMG-7424.jpg" src="https://i.ibb.co/PsGygbwF/IMG-7424.jpg" alt="安老院義工活動" loading="lazy">
+                        <div class="gallery-desc">
+                            <h4 data-i18n="volImg1Title">安老院義工活動</h4>
+                            <p data-i18n="volImg1Desc">探訪老人院，為長者表演魔術、派發禮物陪伴聊天，透過輕鬆互動舒緩長者孤獨情緒，累積老年情緒安撫照護經驗。</p>
+                        </div>
+                    </a>
+                    <a class="gallery-card" href="https://ibb.co/PZDj6fxf" target="_blank" rel="noopener noreferrer">
+                        <span class="cert-tag" data-i18n="tagCommunityLocal">社區兒童衛教</span>
+                        <img data-img="https://i.ibb.co/4Z1tV5W5/IMG-7422.jpg" src="https://i.ibb.co/4Z1tV5W5/IMG-7422.jpg" alt="兒童環保科普" loading="lazy">
+                        <div class="gallery-desc">
+                            <h4 data-i18n="volImg2Title">兒童環保科普活動</h4>
+                            <p data-i18n="volImg2Desc">面向低齡小朋友科普環保知識，練習用淺白簡單的語言傳遞專業資訊，鍛煉親和、通俗的衛教溝通方式。</p>
+                        </div>
+                    </a>
+                    <a class="gallery-card" href="https://ibb.co/prBB9B2X" target="_blank" rel="noopener noreferrer">
+                        <span class="cert-tag" data-i18n="tagOpenDay">大學開放日</span>
+                        <img data-img="https://i.ibb.co/DgHHSH4K/IMG-7423.jpg" src="https://i.ibb.co/DgHHSH4K/IMG-7423.jpg" alt="澳門理工健康科學學院參觀" loading="lazy">
+                        <div class="gallery-desc">
+                            <h4 data-i18n="campImgNewTitle">澳門理工大學護理科開放日</h4>
+                            <p data-i18n="campImgNewDesc">專程參加理工大學開放日，報名健康科學學院參觀護理相關科系，深入瞭解課程架構與臨床實習安排。</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Tab4 專業技能 -->
+    <div class="tab-content" id="tab-4">
+        <section id="ability" class="scroll-animate">
+            <h2 data-i18n="skillMainTitle">綜合專業能力（對應護理崗需求）</h2>
+            <div class="skill-category">
+                <h3 data-i18n="langTitle">三語溝通能力｜澳門臨床必備</h3>
+                <div class="skill-wrap">
+                    <div class="skill-block">
+                        <div class="skill-row">
+                            <span data-i18n="lang1">粵語（本地病患母語溝通）</span>
+                            <span data-i18n="levelNative">母語熟練</span>
+                        </div>
+                        <div class="bar-bg">
+                            <div class="bar-fill" style="width:98%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-block">
+                        <div class="skill-row">
+                            <span data-i18n="lang2">普通話（內地訪澳居民溝通）</span>
+                            <span data-i18n="levelFluent">流利對話</span>
+                        </div>
+                        <div class="bar-bg">
+                            <div class="bar-fill" style="width:95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-block">
+                        <div class="skill-row">
+                            <span data-i18n="lang3">英語（外籍病患、醫療術語閱讀）</span>
+                            <span data-i18n="levelBasic">基礎醫療對話</span>
+                        </div>
+                        <div class="bar-bg">
+                            <div class="bar-fill" style="width:75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3 data-i18n="officeTitle">文書與衛教製作能力</h3>
+                <div class="skill-wrap">
+                    <div class="skill-block">
+                        <div class="skill-row">
+                            <span>Word / Excel / PowerPoint (MOS認證｜病患宣教、檔案整理)</span>
+                            <span>92%</span>
+                        </div>
+                        <div class="bar-bg">
+                            <div class="bar-fill" style="width:92%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-block">
+                        <div class="skill-row">
+                            <span data-i18n="dataSkill">醫療數據分類、病患表格統計（病房登記輔助）</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="bar-bg">
+                            <div class="bar-fill" style="width:88%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3 data-i18n="bioChemTitle">護理理科基礎（升學核心門檻）</h3>
+                <div class="skill-wrap">
+                    <div class="skill-block">
+                        <div class="skill-row">
+                            <span data-i18n="bioSkill">人體生物、解剖基礎、生理運作機制（臨床先修）</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="bar-bg">
+                            <div class="bar-fill" style="width:85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-block">
+                        <div class="skill-row">
+                            <span data-i18n="chemSkill">基礎化學、藥理常識、衛生防疫知識（藥物護理基礎）</span>
+                            <span>82%</span>
+                        </div>
+                        <div class="bar-bg">
+                            <div class="bar-fill" style="width:82%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-block">
+                        <div class="skill-row">
+                            <span data-i18n="firstAidSkill">紅十字急救、創傷護理、生命徵象監測（病房應急）</span>
+                            <span>86%</span>
+                        </div>
+                        <div class="bar-bg">
+                            <div class="bar-fill" style="width:86%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3 data-i18n="mediaTitle">多媒體科普製作（衛教加分技能）</h3>
+                <div class="skill-wrap">
+                    <div class="skill-block">
+                        <div class="skill-row">
+                            <span>C / Python 數據處理｜醫護問卷、檔案批量整理</span>
+                            <span>78%</span>
+                        </div>
+                        <div class="bar-bg">
+                            <div class="bar-fill" style="width:78%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-block">
+                        <div class="skill-row">
+                            <span>HTML / CSS 獨立搭建健康科普網站｜線上衛教平台</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="bar-bg">
+                            <div class="bar-fill" style="width:80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-block">
+                        <div class="skill-row">
+                            <span>Photoshop / Premiere 醫療宣傳短片、衛教資訊圖製作</span>
+                            <span>83%</span>
+                        </div>
+                        <div class="bar-bg">
+                            <div class="bar-fill" style="width:83%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <h4 data-i18n="mediaDetail">完整軟件技能清單（護理場景運用）</h4>
+                <ul>
+                    <li data-i18n="m1">文書處理：病患衛教手冊排版、病房數據Excel統計、健康講座PPT設計</li>
+                    <li data-i18n="m2">程式工具：醫護問卷數據清洗分類、協助臨床資料歸檔</li>
+                    <li data-i18n="m3">網頁開發：搭建免費科普平台，供居民查詢基礎保健資訊</li>
+                    <li data-i18n="m4">影像製作：傷口護理、慢病管理資訊長圖、衛生科普短片拍攝後製</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3 data-i18n="softSkillTitle">護理核心軟實力（面試重點評分項）</h3>
+                <p style="margin-bottom:10px" data-i18n="softDesc">高度匹配澳門公立/私立醫院註冊護士綜合招聘標準：</p>
+                <div class="skill-wrap" style="display:flex;gap:12px;flex-wrap:wrap;">
+                    <span class="skill-tag" data-i18n="s1">高同理心</span>
+                    <span class="skill-tag" data-i18n="s2">情緒觀察與安撫</span>
+                    <span class="skill-tag" data-i18n="s3">細心耐心</span>
+                    <span class="skill-tag" data-i18n="s4">團隊協作配合</span>
+                    <span class="skill-tag" data-i18n="s5">高壓環境抗壓</span>
+                    <span class="skill-tag" data-i18n="s6">自主學習進修</span>
+                    <span class="skill-tag" data-i18n="s7">高效溝通表達</span>
+                    <span class="skill-tag" data-i18n="s8">突發狀況應變</span>
+                    <span class="skill-tag" data-i18n="s9">長者照護適應力</span>
+                </div>
+            </div>
+        </section>
+        <section>
+            <h2 data-i18n="hobbyTitle">個人興趣與持續自學習慣</h2>
+            <div class="skill-wrap" style="display:flex;gap:12px;flex-wrap:wrap;">
+                <span class="skill-tag" data-i18n="h1">人體解剖專業書籍閱讀</span>
+                <span class="skill-tag" data-i18n="h2">長期運動維持體能</span>
+                <span class="skill-tag" data-i18n="h3">醫護人文與護理案例研讀</span>
+                <span class="skill-tag" data-i18n="h4">社區公益健康講座義務參與</span>
+                <span class="skill-tag" data-i18n="h5">線上醫護公開課自學</span>
+            </div>
+        </section>
+    </div>
+
+    <!-- Tab5 升學職業規劃 -->
+    <div class="tab-content" id="tab-5">
+        <section id="plan" class="scroll-animate">
+            <h2 data-i18n="planTitle">升學與長遠職業規劃（護理發展路線）</h2>
+            <h3 data-i18n="planShort">短期目標（中五至中六）</h3>
+            <ul>
+                <li data-i18n="p1">鞏固生物、化學學業成績，持續拉高理科平均分</li>
+                <li data-i18n="p2">報讀高階急救課程，考取更高等級急救證照</li>
+                <li data-i18n="p3">每月不少於四次安老護理類義工，累積臨床照護實習經驗</li>
+                <li data-i18n="p4">持續參加大學暑期科學營，適應大學教學模式，主動與護理系在校生交流</li>
+            </ul>
+
+            <h3 data-i18n="planUni">大學階段發展計劃</h3>
+            <ul>
+                <li data-i18n="pu1">完整修讀護理專業課程，認真完成醫院臨床實習，累積病房一線工作經驗</li>
+                <li data-i18n="pu2">運用多媒體技能製作社區健康宣導短片、衛生教育手冊</li>
+                <li data-i18n="pu3">持續進修考取各類護理相關專業證照，拓寬專業發展領域</li>
+            </ul>
+
+            <h3 data-i18n="planLong">長遠職業發展</h3>
+            <p data-i18n="plText">大學畢業取得澳門註冊護士執照，先於澳門公立或私立醫療機構從事臨床護理工作。後續依據臨床工作經驗，選擇專科護理方向深造進修，長期深耕澳門本地醫護行業，持續為澳門居民提供優質醫療照護服務。</p>
+        </section>
+        <section>
+            <h2 data-i18n="contactTitle">聯絡資訊</h2>
+            <p><span data-i18n="phone">手提電話</span>：(+853) 6224 3822</p>
+            <p><span data-i18n="email">電子郵箱</span>：tangchisan3@gmail.com</p>
+        </section>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
